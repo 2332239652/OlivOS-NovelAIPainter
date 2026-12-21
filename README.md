@@ -148,6 +148,11 @@ OlivOS/plugin/data/NovelAIPainterV9/data/
 
 ## 许可与致谢
 
-- 本项目以 **MIT** 协议开源，见 [LICENSE](LICENSE)。
+本项目维护者有权授权的原创部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。除第 2 条列明的 Anthropic 等排除方外，其他使用者可按条款商用、修改和再分发。再分发时须保留版权、许可声明和第 2 条限制。
+
+第三方内容沿用各自的授权。此前按 MIT 发布的版本保留原授权。
+
+下列第三方片段及其原有内容继续适用 MIT。
+
 - `_NSFW_HARD_LOCK` 片段取自 [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge)（MIT）。
 - 感谢 OlivOS 与 OlivaDice 生态提供的插件框架与事件模型。
